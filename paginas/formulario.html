@@ -1,0 +1,170 @@
+﻿<html>
+
+<head>
+
+	<title> Deixe sua opinião!</title>
+	<link rel="stylesheet" type="text/css"  href="../estilos/dropdrop.css" />
+
+</head>
+
+<body>
+
+<ul class="menu">
+	<li><a href="../index.html">Home</a></li>
+	<li> <a href="../paginas/tabela_inst.html">Fundação dos bairros</a> </li>
+	<li><a href="#">R. A. Centro</a>
+		<ul>
+			<li><a href="../paginas/centro.html">Bairro Centro</a></li>
+			<li><a href="#">Bairro Nossa Senhora de Lourdes</a></li>
+			<li><a href="../paginas/nsmedianeira.html">Bairro Nossa Senhora Medianeira</a></li>
+			<li><a href="#">Bairro Nossa Senhora de Fátima</a></li>
+			<li><a href="../paginas/nonoai.html">Bairro Nonoai</a></li>
+			<li><a href="#">Bairro Nossa Senhora do Rosário</a></li>
+			<li><a href="#">Bairro Bonfim</a></li> 
+		</ul>
+	</li>
+	<li><a href="#">R. A. Norte</a>
+		<ul>
+			<li><a href="#">Bairro Carolina</a></li>
+			<li><a href="#">Bairro Caturrita</a></li>
+			<li><a href="#">Bairro Chácara das Flores </a></li>
+			<li><a href="#">Bairro Divina Providência </a></li>
+			<li><a href="#">Bairro Nossa Senhora do Perpétuo Socorro </a></li>
+			<li><a href="#">Bairro Salgado Filho </a></li>
+		</ul>
+	</li>
+	<li><a href="#">R. A. Nordeste</a>
+		<ul>
+			<li><a href="#">Bairro Campestre do Menino Deus</a></li>
+			<li><a href="#">Bairro Itararé</a></li>
+			<li><a href="#">Bairro Km Três</a></li>
+			<li><a href="#">Bairro Menino Jesus</a></li>
+			<li><a href="#">Bairro Nossa Senhora das Dores</a></li>
+			<li><a href="#">Bairro Presidente João Goulart</a></li>
+		</ul>
+	</li>	
+	<li><a href="#">R. A. Centro-Leste</a>
+		<ul>
+			<li><a href="#">Bairro Cerrito</a></li>
+			<li><a href="#">Bairro Diácono João Luiz Pozzobon</a></li>
+			<li><a href="#">Bairro Pé-de-Plátano</a></li>
+			<li><a href="#">Bairro São José</a></li>
+		</ul>
+	</li>
+	<li><a href="#">R. A. Leste</a>
+		<ul>
+			<li> <a href="../paginas/camobi.html">Bairro Camobi</a></li>
+		</ul>
+	</li>
+	<li><a href="#">R. A. Sul</a>
+		<ul>
+			<li><a href="#">Bairro Dom Antônio Reis</a></li>
+			<li><a href="#">Bairro Lorenzi</a></li>
+			<li><a href="#">Bairro Tomazetti</a></li>
+			<li><a href="#">Bairro Urlândia</a></li>
+		</ul>
+	</li>
+	<li><a href="#">R. A. Centro-Oeste</a>
+		<ul>
+			<li><a href="#">Bairro Duque de Caxias</a></li>
+			<li><a href="#">Bairro Noal</a></li>
+			<li><a href="#">Bairro Passo D’Areia</a></li>
+			<li><a href="#">Bairro Patronato</a></li>
+			<li><a href="#">Bairro Uglione</a></li>
+		</ul>
+	</li>
+	<li><a href="#">R. A. Oeste</a>
+		<ul>
+			<li><a href="#">Bairro Agro-Industrial</a></li>
+			<li><a href="#">Bairro Boi Morto</a></li>
+			<li><a href="#">Bairro Juscelino Kubistchek</a></li>
+			<li><a href="#">Bairro Nova Santa Marta</a></li>
+			<li><a href="#">Bairro Pinheiro Machado</a></li>
+			<li><a href="#">Bairro Renascença</a></li>
+			<li><a href="#">Bairro São João</a></li>
+			<li><a href="#">Bairro Tancredo Neves</a></li> 
+		</ul>
+	</li>
+	<li> <a href="../paginas/ficha_tecnica.html">Ficha Técnica</a> </li>
+	<li> <a href="../paginas/formulario.html">Sugestões </li></a>
+</ul>
+
+<div class="brasao">
+	
+	<img src="../figuras/Logo_BrasaoPMSM.png" alt="santamaria"></img>
+
+</div>
+
+
+<div class="texto">
+
+	<h1 align="center"> Deixe sua sugestão, crítica ou colaboração ao nosso projeto:</h1>
+
+	<form method="post" action="sucesso_opi.html">
+
+		<fieldset>
+		<legend>Dados pessoais</legend>
+		Nome: <br>
+		<input type="text" name="nome"> <br>
+		Email: <br>
+		<input type="text" name="email"> <br>
+		Profissão: <br>
+		<input type="text" name="profis"> <br>
+		Sexo: <br>
+		<input type="radio" name="sexo" value="fem"> Feminino
+		<input type="radio" name="sexo" value="mas"> Masculino
+		<input type="radio" name="sexo" value="ind"> Indefinido <br>
+		Cidade: <br>
+		<select name="selcidade" size="2" multiple>
+			<option> Santa Maria </option>
+			<option> Outra cidade </option>
+		</select>
+		<br>
+		<br>
+		Naturalidade (onde nasceu): <br>
+		<select name="selnatural" size="2" multiple>
+			<option> Santa Maria </option>
+			<option> Outra cidade </option>
+		</select>
+		</fieldset>
+<br>
+<br>
+<br>
+<br>
+		<fieldset> 
+		<legend> Opinião </legend>
+		
+		Por qual meio de comunicação você soube do nosso projeto? <br>
+		
+		<input type="checkbox" name="chk1" value="iplan"> Instituto de Planejamento de Santa Maria <br>
+		<input type="checkbox" name="chk2" value="prefs"> Prefeitura Municipal de Santa Maria <br>
+		<input type="checkbox" name="chk3" value="adesm"> Agência de Desenvolvimento de Santa Maria <br>
+		<input type="checkbox" name="chk4" value="outro"> Outro meio de comunicação <br>
+		<br>
+		<br>
+		Que informações você considera mais relevante no projeto? <br>
+		
+		<input type="checkbox" name="chk5" value="pop"> Dados populacionais <br>
+		<input type="checkbox" name="chk6" value="hist"> História da localidade <br>
+		<input type="checkbox" name="chk7" value="tur"> Pontos turísticos <br>
+		<input type="checkbox" name="chk8" value="out2"> Outros <br>
+		<br>
+		<br>
+		Quer deixar alguma informação ou sugestão? Use o espaço abaixo: <br>
+		<textarea name="opiniao" cols="30" rows="5"> </textarea> <br>		
+		</fieldset>
+		<input type="reset" name="reseta" value="Limpar">
+		<input type="submit" name="submete" value="Enviar">
+		
+	</form>
+
+
+<div class="botao">
+		<a href="../index.html"> <img src="../figuras/voltar.png" alt="voltar"></a>
+</div>
+
+</div>
+
+</body>
+
+</html>
